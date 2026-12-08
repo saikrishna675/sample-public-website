@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root{font-family:"DM Sans",Arial,sans-serif;color:#18233b;background:#f7f9fc;font-synthesis:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0}
+.site-header{height:76px;padding:0 max(6vw,24px);display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #e8edf4}
+.brand{display:flex;align-items:center;gap:10px;color:#18233b;text-decoration:none;font-weight:700;font-size:18px}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#275efe;color:white;font-family:Manrope,sans-serif}
+nav{display:flex;gap:28px}
+nav a{color:#5c6880;text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover{color:#275efe}
+.hero{padding:82px max(6vw,24px);display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center;background:linear-gradient(135deg,#f3f7ff,#fff 65%)}
+.eyebrow{text-transform:uppercase;letter-spacing:1.6px;color:#275efe;font-size:11px;font-weight:700}
+h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-2px;margin:16px 0}
+h1 span{color:#275efe}
+.hero-text,.section-heading>p:last-child,.contact-section>div>p:not(.eyebrow){color:#68748b;line-height:1.75;max-width:570px}
+.primary-link{display:inline-flex;gap:18px;align-items:center;margin-top:18px;padding:14px 20px;border-radius:10px;background:#275efe;color:#fff;text-decoration:none;font-weight:700}
+.architecture-card{padding:28px;border:1px solid #e6ebf4;border-radius:20px;background:#fff;box-shadow:0 18px 55px #20365d12}
+.flow-node{display:flex;align-items:center;gap:14px}
+.node-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#edf2ff;color:#275efe;font-size:12px;font-weight:700}
+.flow-node strong,.flow-node small{display:block}
+.flow-node small{margin-top:4px;color:#7b879b;font-size:12px}
+.flow-line{height:25px;width:1px;background:#cbd5e7;margin:4px 0 4px 20px}
+.section{padding:76px max(6vw,24px)}
+.section-heading{text-align:center;max-width:680px;margin:0 auto 34px}
+h2{font-size:clamp(28px,3vw,40px);letter-spacing:-1px;margin:10px 0}
+.section-heading>p:last-child{margin-left:auto;margin-right:auto}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.feature{padding:24px;border:1px solid #e7ecf4;border-radius:16px;background:#fff}
+.feature>span{color:#275efe;font-size:12px;font-weight:700}
+.feature h3{margin:18px 0 8px}
+.feature p{color:#68748b;font-size:14px;line-height:1.65;margin-bottom:0}
+.contact-section{padding:76px max(6vw,24px);display:grid;grid-template-columns:1fr 1fr;gap:7vw;background:#101d38;color:#fff}
+.contact-section>div>p:not(.eyebrow){color:#b8c3d8}
+.status-panel{display:flex;gap:12px;align-items:center;margin-top:28px;padding:16px;border:1px solid #34425e;border-radius:12px;max-width:390px}
+.status-panel strong,.status-panel small{display:block}
+.status-panel small{margin-top:4px;color:#aebbd1;font-size:12px}
+.status-dot{width:10px;height:10px;flex:none;border-radius:50%;background:#e0a43a}
+.status-dot.online{background:#36c98f}
+.status-dot.offline{background:#ef6570}
+.contact-form{display:grid;gap:10px;padding:26px;border-radius:18px;background:#fff;color:#18233b}
+.contact-form label{font-size:13px;font-weight:700;margin-top:4px}
+.contact-form input,.contact-form textarea{width:100%;padding:12px 13px;border:1px solid #dce3ef;border-radius:9px;font:inherit;color:#18233b;background:#fbfcff}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #9bb4ff;border-color:#275efe}
+.contact-form button{margin-top:8px;padding:14px;border:0;border-radius:9px;background:#275efe;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.contact-form button:disabled{opacity:.6;cursor:wait}
+.form-result{min-height:20px;margin:2px 0 0;font-size:13px;color:#275efe}
+footer{display:flex;justify-content:space-between;gap:16px;padding:24px max(6vw,24px);color:#78849a;background:#fff;font-size:12px}
+@media(max-width:800px){.hero,.contact-section{grid-template-columns:1fr}.hero{padding-top:56px;padding-bottom:56px}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.site-header{height:auto;min-height:70px;flex-wrap:wrap;gap:12px;padding-top:14px;padding-bottom:14px}nav{gap:16px}.feature-grid{grid-template-columns:1fr}footer{flex-direction:column}.architecture-card{padding:20px}}

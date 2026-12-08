@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A sample website demonstrating browser, server, API and PostgreSQL connections.">
+  <title>ConnectDemo — How a website works</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ConnectDemo home"><span class="brand-mark">C</span> ConnectDemo</a>
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A beginner-friendly full-stack demo</p>
+        <h1>See how a website connects <span>from browser to database.</span></h1>
+        <p class="hero-text">This sample website has a front end, a Node.js server, an API and a PostgreSQL database. Send a test message and follow the data journey.</p>
+        <a class="primary-link" href="#contact">Try the contact form <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="architecture-card" aria-label="Website connection flow">
+        <div class="flow-node"><span class="node-icon">01</span><div><strong>Your browser</strong><small>HTML, CSS and JavaScript</small></div></div>
+        <div class="flow-line"></div>
+        <div class="flow-node"><span class="node-icon">02</span><div><strong>Node.js server</strong><small>Receives and processes requests</small></div></div>
+        <div class="flow-line"></div>
+        <div class="flow-node"><span class="node-icon">03</span><div><strong>API endpoint</strong><small>POST /api/contact</small></div></div>
+        <div class="flow-line"></div>
+        <div class="flow-node"><span class="node-icon">04</span><div><strong>PostgreSQL</strong><small>Saves the message in a table</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="section-heading">
+        <p class="eyebrow">The connection</p>
+        <h2>Four parts, one working website</h2>
+        <p>Each part has a separate job. The server keeps database credentials private; the browser never connects directly to PostgreSQL.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><span>01</span><h3>Front end</h3><p>The pages and form you see in Chrome, Edge or a mobile browser.</p></article>
+        <article class="feature"><span>02</span><h3>Backend</h3><p>The Node.js application validates requests and decides what should happen.</p></article>
+        <article class="feature"><span>03</span><h3>API</h3><p>A defined route carries data between the browser and backend.</p></article>
+        <article class="feature"><span>04</span><h3>Database</h3><p>PostgreSQL stores the contact message so it remains available later.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">Live demo</p>
+        <h2>Send a test message</h2>
+        <p>Submit this form. The browser sends the details to the backend, and the backend inserts them into PostgreSQL.</p>
+        <div class="status-panel">
+          <span class="status-dot" id="status-dot"></span>
+          <div><strong id="connection-status">Checking server and database…</strong><small id="connection-detail">Contacting /api/health</small></div>
+        </div>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" maxlength="100" required placeholder="e.g. Rahul Sharma">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" maxlength="254" required placeholder="you@example.com">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" maxlength="3000" required placeholder="Write a test message…"></textarea>
+        <button type="submit" id="submit-button">Save message in PostgreSQL</button>
+        <p class="form-result" id="form-result" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><span>ConnectDemo</span><span>Learning project · Browser → Server → API → Database</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
