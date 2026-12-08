@@ -1,13 +1,11 @@
--- Run this in pgAdmin while connected to the website_demo database.
 CREATE TABLE IF NOT EXISTS contact_messages (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
     email VARCHAR(254) NOT NULL,
-    message TEXT NOT NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    message VARCHAR(3000) NOT NULL,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
 
--- Optional: check saved messages in pgAdmin.
 SELECT id, name, email, message, created_at
 FROM contact_messages
 ORDER BY id DESC;
